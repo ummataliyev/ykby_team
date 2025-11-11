@@ -1,4 +1,4 @@
-djangorestframework==3.14.0
+djangorestframework==3.15.2
 environs==9.5.0
 flake8==6.0.0
 pip-chill==1.0.3
